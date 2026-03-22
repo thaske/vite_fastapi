@@ -1,0 +1,13 @@
+{
+  "../../vite/legacy-polyfills-legacy": {
+    "file": "assets/polyfills-legacy-f4c2b91e.js",
+    "isEntry": true,
+    "src": "../../vite/legacy-polyfills-legacy"
+  },
+  "src/entry.ts": {
+    "css": ["assets/entry-74d0d5dd.css"],
+    "file": "assets/entry-2e8a3a7a.js",
+    "isEntry": true,
+    "src": "src/entry.ts"
+  }
+}
